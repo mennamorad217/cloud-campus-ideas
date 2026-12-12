@@ -19,3 +19,7 @@ Our idea is to create a cloud-based space for sharing university course material
 • Easy access to course materials anytime.
 • Better organization of educational files.
 • Saves students time and effort.
+
+## Project Scope
+This project focuses on providing an organized cloud-based space for university course materials.
+It aims to make educational resources easier to access and share.
