@@ -11,5 +11,4 @@ The project uses cloud computing concepts to:
 * Store course materials online.
 * Allow students to access files from different locations.
 * Make sharing educational resources easier.
-*
 
